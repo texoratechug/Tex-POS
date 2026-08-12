@@ -1,0 +1,6 @@
+{
+  "name": "HardwarePro POS",
+  "description": "Complete TexPOS Industrial Hardware Point of Sale application with inventory, ticketing, checkout, accounts, and reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
